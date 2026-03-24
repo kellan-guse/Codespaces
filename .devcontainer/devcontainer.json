@@ -1,0 +1,13 @@
+{
+    "name": "Virtual PC",
+    "image": "mcr.microsoft.com/devcontainers/universal:2",
+    "features": {
+        "ghcr.io/devcontainers/features/desktop-lite:1": {
+            "version": "latest",
+            "password": "replit"
+        }
+    },
+    "forwardPorts": [6080],
+    "postCreateCommand": "wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb && sudo apt-get update && sudo apt install ./google-chrome-stable_current_amd64.deb -y && rm google-chrome-stable_current_amd64.deb",
+    "runArgs": ["--init", "--shm-size=1g"]
+}
